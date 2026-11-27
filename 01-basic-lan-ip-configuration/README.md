@@ -9,7 +9,8 @@ A simple local area network (LAN) built in Cisco Packet Tracer. Seven PCs and tw
 - Verify connectivity between all devices
 
 ## Topology
-![Network Topology](topology.png)
+<img width="662" height="573" alt="image" src="https://github.com/user-attachments/assets/494e5b4e-49b5-4280-bdbf-d9984ef7d2b7" />
+
 
 ## Devices Used
 | Device | Quantity |
