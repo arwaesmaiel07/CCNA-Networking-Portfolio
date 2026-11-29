@@ -10,7 +10,9 @@ A small network built in Cisco Packet Tracer where a switch is configured with a
 - Understand the security limits of Telnet
 
 ## Topology
-![Network Topology](topology.png)
+
+<img width="1031" height="676" alt="image" src="https://github.com/user-attachments/assets/6a0a12e0-5f24-492c-a4f8-cb7e9f5c8d4b" />
+
 
 ## Devices Used
 | Device | Quantity |
